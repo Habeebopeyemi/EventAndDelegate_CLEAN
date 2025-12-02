@@ -1,0 +1,15 @@
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/bin/Debug/net8.0/Core.deps.json
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/bin/Debug/net8.0/Core.dll
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/bin/Debug/net8.0/Core.pdb
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/bin/Debug/net8.0/Domain.dll
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/bin/Debug/net8.0/Domain.pdb
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/obj/Debug/net8.0/Core.csproj.AssemblyReference.cache
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/obj/Debug/net8.0/Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/obj/Debug/net8.0/Core.AssemblyInfoInputs.cache
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/obj/Debug/net8.0/Core.AssemblyInfo.cs
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/obj/Debug/net8.0/Core.csproj.CoreCompileInputs.cache
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/obj/Debug/net8.0/Core.csproj.Up2Date
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/obj/Debug/net8.0/Core.dll
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/obj/Debug/net8.0/refint/Core.dll
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/obj/Debug/net8.0/Core.pdb
+/Users/mac/RiderProjects/AdvanceCS/EventAndDelegate_CLEAN/Core/obj/Debug/net8.0/ref/Core.dll
